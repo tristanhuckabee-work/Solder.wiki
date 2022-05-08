@@ -5,3 +5,4 @@
 ## Stretch Goals
 - Search Bar
 - Seller Pages
+- Reviews
