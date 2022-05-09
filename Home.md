@@ -8,4 +8,5 @@ A website where users can buy and sell refurbished or custom electronics, based 
 ## [State Shape](https://github.com/tristanhuckabee-work/Solder/wiki/state-shape)
 ## [ScoreCard](https://github.com/tristanhuckabee-work/Solder/wiki/new)
 This is not yet linked
+## [Wireframes](https://github.com/tristanhuckabee-work/Solder/wiki/wireframes)
 
