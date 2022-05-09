@@ -24,6 +24,7 @@
 | pics        | text        |              |
 | createdAt   | timestamp   | not null     |
 | updatedAt   | timestamp   | not null     |
+- Item.sellerId references User.id
 ## Cart
 | column      | datatype    | details      |
 |-------------|-------------|--------------|
@@ -31,6 +32,7 @@
 | owner       | int         | not null     |
 | createdAt   | timestamp   | not null     |
 | updatedAt   | timestamp   | not null     |
+- Cart.owner references User.id
 ## ItemsInCart
 | column    | datatype  | details      |
 |-----------|-----------|--------------|
@@ -39,6 +41,8 @@
 | cartId    | int       | not null     |
 | createdAt | timestamp | not null     |
 | updatedAt | timestamp | not null     |
+- ItemsInCart.itemId references Item.id
+- ItemsInCart.cartId references Cart.id
 ## Wishlist
 | column    | datatype  | details      |
 |-----------|-----------|--------------|
@@ -46,6 +50,7 @@
 | owner     | int       | not null     |
 | createdAt | timestamp | not null     |
 | updatedAt | timestamp | not null     |
+- Wishlist.owner references User.id
 ## ItemsInWishlist
 | column     | datatype  | details      |
 |------------|-----------|--------------|
@@ -54,6 +59,8 @@
 | itemId     | int       | not null     |
 | createdAt  | timestamp | not null     |
 | updatedAt  | timestamp | not null     |
+- ItemsInWishlist.wishlistId references Wishlist.id
+- ItemsInWishlist.itemId references Item.id
 ## Favorite
 | column    | datatype  | details      |
 |-----------|-----------|--------------|
@@ -62,3 +69,5 @@
 | itemId    | int       | not null     |
 | createdAt | timestamp | not null     |
 | updatedAt | timestamp | not null     |
+- Favorite.userId references User.id
+- Favorite.itemId references Item.id
