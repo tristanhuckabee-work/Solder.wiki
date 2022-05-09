@@ -1,5 +1,7 @@
+## Full CRUD
 - Items for Sale
 - Cart
+## Additional Partial CRUD
 - Wishlist
 - Favorites
 ## Stretch Goals
