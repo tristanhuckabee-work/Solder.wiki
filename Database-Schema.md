@@ -1,4 +1,4 @@
-![solder schema](https://user-images.githubusercontent.com/87467157/167432027-e7b544be-d7ce-411c-b5f2-ad3f2f4a90b9.PNG)
+![solder_schema_basic](https://user-images.githubusercontent.com/87467157/167473555-f24d71cb-bd0e-4f10-afcf-f1bdd52e434b.PNG)
 
 [See Schema Here](https://dbdiagram.io/d/627714bb7f945876b6d529e4)
 ## User
@@ -43,6 +43,9 @@
 | updatedAt | timestamp | not null     |
 - ItemsInCart.itemId references Item.id
 - ItemsInCart.cartId references Cart.id
+
+# Stretch Goals
+![solder schema](https://user-images.githubusercontent.com/87467157/167432027-e7b544be-d7ce-411c-b5f2-ad3f2f4a90b9.PNG)
 ## Wishlist
 | column    | datatype  | details      |
 |-----------|-----------|--------------|
