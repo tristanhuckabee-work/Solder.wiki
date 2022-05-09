@@ -8,9 +8,9 @@
 
 <!--- ## Wishlist
 ![etsy_wishlist_screenshot](https://user-images.githubusercontent.com/87467157/167468134-64a5ec64-9dcd-4d93-83fc-7fa3a506cebc.PNG)
- ## Logo, colors, and fonts
---->
 
+--->
+## Logo, colors, and fonts
 ![favicon ico](https://user-images.githubusercontent.com/87467157/167470077-5a31cf64-7f38-4603-9e2a-41f217cfd7f3.svg)
 - 'white': #eeeeee
 - 'black': #202020
