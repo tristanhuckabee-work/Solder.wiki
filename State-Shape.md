@@ -10,7 +10,7 @@ state: {
   - }
   - cart: { items:   [ ... ] }
 }
-## Stretch Goals
+<!--- ## Stretch Goals
 state: {
   - session: { user }
   - items: {
@@ -27,4 +27,4 @@ state: {
   - wishlist: {
     - items: [ ##, ##, ... ]
   - }
-}
+} --->
