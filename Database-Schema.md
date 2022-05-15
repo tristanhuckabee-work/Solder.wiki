@@ -44,7 +44,7 @@
 - ItemsInCart.itemId references Item.id
 - ItemsInCart.cartId references Cart.id
 
-# Stretch Goals
+<!--- # Stretch Goals
 ![solder schema](https://user-images.githubusercontent.com/87467157/167432027-e7b544be-d7ce-411c-b5f2-ad3f2f4a90b9.PNG)
 ## Wishlist
 | column    | datatype  | details      |
@@ -73,4 +73,4 @@
 | createdAt | timestamp | not null     |
 | updatedAt | timestamp | not null     |
 - Favorite.userId references User.id
-- Favorite.itemId references Item.id
+- Favorite.itemId references Item.id --->
