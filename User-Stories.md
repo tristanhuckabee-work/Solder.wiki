@@ -13,6 +13,7 @@
 - U: As a signed-in `user`, I want to be able to change the count of a specific `item` in my `cart` to stay within budget or practice self-control.
 - D: As a signed-in `user`, I want to be able to remove `item`s from `cart` to avoid buying something.
   - As a signed-in `user`, I want to be able to clear my `cart` to avoid buying anything.
+<!---
 ## Wishlist - CRUD
 - C: As a signed-in `user`, I want to be able to add `item`s to my `wishlist`s to remember for later.
 - R: As a signed-in `user`, I want to be able to view the `item`s in my `wishlist`s to see what I've been wanting.
@@ -22,3 +23,4 @@
 - C: As a signed-in `user`, I want to be able to `favorite` `item`s to remember for later.
 - R: As a signed-in `user`, I want to be able to see if I've `favorite`d an `item` to remember if I liked it.
 - D: As a signed-in `user`, I want to be able to un`favorite` `item`s to update my tastes.
+--->
