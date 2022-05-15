@@ -1,10 +1,9 @@
-## Full CRUD
+## Completed
 - Items for Sale
 - Cart
-## Additional/Partial CRUD
+- Search Bar
+## Stretch Goals
+- Reviews
+- Seller Pages
 - Wishlist
 - Favorites
-## Stretch Goals
-- Search Bar
-- Seller Pages
-- Reviews
