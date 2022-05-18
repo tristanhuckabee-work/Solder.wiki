@@ -1,9 +1,7 @@
 ## Completed
-- Items for Sale
-- Cart
-- Search Bar
+- [x] Items for Sale
+- [x] Cart
 ## Stretch Goals
-- Reviews
-- Seller Pages
-- Wishlist
-- Favorites
+- [x] Reviews
+- [ ] Search Bar
+- [ ] Seller Pages
