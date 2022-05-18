@@ -1,4 +1,4 @@
-## Completed
+## Core Goals
 - [x] Items for Sale
 - [x] Cart
 ## Stretch Goals
