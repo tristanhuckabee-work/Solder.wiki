@@ -8,23 +8,11 @@ state: {
     - items:   [ { }, { }, ... ],
     - sellers: [ { }, { }, ... ]
   - }
-  - cart: { items:   [ ... ] }
-}
-<!--- ## Stretch Goals
-state: {
-  - session: { user }
-  - items: {
+  - reviews: {
     - 0: { ... },
     - 1: { ... },
     - ...
-    - items:   [ { }, { }, ... ],
-    - sellers: [ { }, { }, ... ]
+    - reviews:   [ { }, { }, ... ],
   - }
   - cart: { items:   [ ... ] }
-  - favorites: {
-    - items: [ ##, ##, ... ]
-  - }
-  - wishlist: {
-    - items: [ ##, ##, ... ]
-  - }
-} --->
+}
