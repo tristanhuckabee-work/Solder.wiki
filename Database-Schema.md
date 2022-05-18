@@ -1,6 +1,6 @@
-![solder_schema_basic](https://user-images.githubusercontent.com/87467157/167473555-f24d71cb-bd0e-4f10-afcf-f1bdd52e434b.PNG)
+[![new db](https://user-images.githubusercontent.com/87467157/169120707-d4a02595-ff4a-46bc-adee-838c43d3fb89.PNG)](https://dbdiagram.io/d/627714bb7f945876b6d529e4)
 
-[See Schema Here](https://dbdiagram.io/d/627714bb7f945876b6d529e4)
+[See Schema Here](https://dbdiagram.io/d/627714bb7f945876b6d529e4) or Click the Image Above
 ## User
 | column         | datatype    | details          |
 |----------------|-------------|------------------|
@@ -43,34 +43,13 @@
 | updatedAt | timestamp | not null     |
 - ItemsInCart.itemId references Item.id
 - ItemsInCart.cartId references Cart.id
-
-<!--- # Stretch Goals
-![solder schema](https://user-images.githubusercontent.com/87467157/167432027-e7b544be-d7ce-411c-b5f2-ad3f2f4a90b9.PNG)
-## Wishlist
-| column    | datatype  | details      |
-|-----------|-----------|--------------|
-| id        | int       | pk, not null |
-| owner     | int       | not null     |
-| createdAt | timestamp | not null     |
-| updatedAt | timestamp | not null     |
-- Wishlist.owner references User.id
-## ItemsInWishlist
-| column     | datatype  | details      |
-|------------|-----------|--------------|
-| id         | int       | pk, not null |
-| wishlistId | int       | not null     |
-| itemId     | int       | not null     |
-| createdAt  | timestamp | not null     |
-| updatedAt  | timestamp | not null     |
-- ItemsInWishlist.wishlistId references Wishlist.id
-- ItemsInWishlist.itemId references Item.id
-## Favorite
-| column    | datatype  | details      |
-|-----------|-----------|--------------|
-| id        | int       | pk, not null |
-| userId    | int       | not null     |
-| itemId    | int       | not null     |
-| createdAt | timestamp | not null     |
-| updatedAt | timestamp | not null     |
-- Favorite.userId references User.id
-- Favorite.itemId references Item.id --->
+## Reviews
+| column | datatype | details |
+|--------|----------|---------|
+| id | int | pk, not null |
+| user_id | int | not null |
+| item_id | int | not null |
+| rating | int | not null |
+| review | text |  |
+| created_at | timestamp | not null |
+| updated_at | timestamp | not null |
